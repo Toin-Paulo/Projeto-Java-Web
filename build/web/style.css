@@ -1,0 +1,44 @@
+*{
+    margin: 0 auto
+}
+header{
+    width: 90%;
+    background-color: #c0c0c0;
+    padding: 10px
+}
+nav{
+    width: 90%;
+    background-color: #dae5f7;
+    padding: 10px;
+    display: flex;
+    align-items: center
+}
+nav a{
+    color: black;
+    text-decoration: none;
+
+}
+nav a:hover{
+    color: blue;
+}
+
+main {
+    width: 90%;
+    height: 500px;
+    padding: 10px;
+    background-color: #ededed
+}
+
+footer{
+    width: 90%;
+    padding: 10px;
+    background-color: #c0c0c0;
+}
+
+iframe{
+    text-align: center;
+    border: 0px;
+    width: 90%;
+    height: 500px;
+}
+
